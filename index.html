@@ -25,6 +25,12 @@ ul{margin:0;padding-inline-start:20px}
 li{margin:6px 0}
 .note{font-size:14px;color:var(--muted);margin-top:26px;text-align:center}
 a{color:var(--accent)}
+.lead{font-size:17px;margin:0;color:var(--ink)}
+.card--gold{background:#fdf8ea;border-color:#e8d9b0}
+.card--gold h2{color:#8a6a2a}
+.shot{display:block;width:100%;max-width:360px;margin:16px auto 0;border-radius:14px;border:1px solid var(--line);box-shadow:0 10px 26px rgba(28,35,33,.14)}
+.shots{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+.shots img{flex:1 1 140px;min-width:130px;max-width:220px;border-radius:12px;border:1px solid var(--line)}
 footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:var(--muted);text-align:center}
 </style>
 </head>
@@ -40,14 +46,31 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;font-si
 </header>
 
 <div class="card">
-  <h2>ما في التطبيق</h2>
+  <h2>إيه هو رواء</h2>
+  <p class="lead">تطبيق عربي للقرآن الكريم وأوقات الصلاة، بلا إعلانات وبلا حساب. تقرا وتتابع صلاتك وأذكارك من مكان واحد، وواجهته عربية من أولها لآخرها.</p>
+</div>
+
+<div class="card">
+  <h2>اللي جوه التطبيق</h2>
   <ul>
     <li>المصحف كاملًا بترتيب الصفحات كما في المصحف المطبوع.</li>
-    <li>أوقات الصلاة والأذان.</li>
-    <li>التذكير بالورد اليومي.</li>
+    <li>مواقيت الصلاة والأذان، والقبلة، ومتابعة الصلوات.</li>
+    <li>الأذكار والأدعية، والمسبحة.</li>
+    <li>الحديث والتفسير.</li>
+    <li>إذاعة القرآن الكريم والتلاوات.</li>
     <li>واجهة عربية، ووضع ليلي.</li>
-    <li>لا إعلانات ولا حساب مطلوب.</li>
+    <li>لا إعلانات، ولا حساب مطلوب، والقراءة شغالة من غير إنترنت.</li>
   </ul>
+  <div class="shots">
+    <img src="home.png" alt="شاشة الرئيسية في تطبيق رواء" loading="lazy">
+    <img src="mushaf.png" alt="صفحة من المصحف في تطبيق رواء" loading="lazy">
+  </div>
+</div>
+
+<div class="card card--gold">
+  <h2>كارت الآية: صورة أو فيديو</h2>
+  <p>اختار أي آية من المصحف، واختار صورة من مكتبة التطبيق أو من صور تليفونك، واكتب السطر اللي تحبه تحت الآية، والتطبيق يطلّع الكارت صورة تشاركها، أو فيديو.</p>
+  <img class="shot" src="card.png" alt="كارت آية على صورة، من داخل التطبيق" loading="lazy">
 </div>
 
 <div class="card">
