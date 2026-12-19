@@ -1,0 +1,139 @@
+{
+ "schema": 1,
+ "updated": "2026-12-19",
+ "adhans": [
+  {
+   "id": "qatami-short",
+   "name": "ناصر القطامي — أذان قصير",
+   "reciter": "ناصر القطامي",
+   "length": 132,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/400861.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت ناصر القطامي — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": true,
+   "note": "أقصر تسجيل متاح من الأصوات المطلوبة"
+  },
+  {
+   "id": "dosari",
+   "name": "ياسر الدوسري",
+   "reciter": "ياسر الدوسري",
+   "length": 182,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/319070.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت ياسر الدوسري — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  },
+  {
+   "id": "afasy-fajr",
+   "name": "مشاري العفاسي — أذان الفجر",
+   "reciter": "مشاري العفاسي",
+   "length": 187,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/168410.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت مشاري العفاسي — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": "فيه «الصلاة خير من النوم»"
+  },
+  {
+   "id": "mulla-2",
+   "name": "علي بن أحمد ملا — أذان الحرم ٢",
+   "reciter": "علي بن أحمد ملا",
+   "length": 214,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/4002.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت علي بن أحمد ملا — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  },
+  {
+   "id": "afasy-1",
+   "name": "مشاري العفاسي — أذان ١",
+   "reciter": "مشاري العفاسي",
+   "length": 240,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/168408.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت مشاري العفاسي — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  },
+  {
+   "id": "basit",
+   "name": "عبد الباسط عبد الصمد",
+   "reciter": "عبد الباسط عبد الصمد",
+   "length": 244,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/4026.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت عبد الباسط عبد الصمد — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  },
+  {
+   "id": "mulla-1",
+   "name": "علي بن أحمد ملا — أذان الحرم ١",
+   "reciter": "علي بن أحمد ملا",
+   "length": 246,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/4003.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت علي بن أحمد ملا — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  },
+  {
+   "id": "afasy-2",
+   "name": "مشاري العفاسي — أذان ٢",
+   "reciter": "مشاري العفاسي",
+   "length": 257,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/168409.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت مشاري العفاسي — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  },
+  {
+   "id": "qatami",
+   "name": "ناصر القطامي",
+   "reciter": "ناصر القطامي",
+   "length": 135,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/317311.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت ناصر القطامي — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  },
+  {
+   "id": "basit-cairo",
+   "name": "عبد الباسط عبد الصمد — أذان القاهرة",
+   "reciter": "عبد الباسط عبد الصمد",
+   "length": 200,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/1026.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت عبد الباسط عبد الصمد — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  },
+  {
+   "id": "afasy-3",
+   "name": "مشاري العفاسي — أذان ٣",
+   "reciter": "مشاري العفاسي",
+   "length": 288,
+   "url": "https://dl2.islamweb.net/Audio3/Adan/168411.mp3?download=1",
+   "source": "islamweb",
+   "credit": "أذان بصوت مشاري العفاسي — مكتبة إسلام ويب (وزارة الأوقاف والشؤون الإسلامية، قطر)",
+   "short": false,
+   "note": ""
+  }
+ ],
+ "radios": [
+  {
+   "id": "quran-cairo",
+   "name": "إذاعة القرآن الكريم من القاهرة",
+   "url": "https://stream.zeno.fm/tv0x28xvyc9uv",
+   "urls": [
+    "https://stream.zeno.fm/tv0x28xvyc9uv",
+    "https://stream.radiojar.com/8s5u5tpdtwzuv",
+    "https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eCxOS4PStqG9DuEjAr2ZjZQtvS3d4y9r0cvRhvS17SGN/a_7a4vuubc6mo8.m3u8"
+   ]
+  }
+ ]
+}
