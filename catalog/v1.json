@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "adhans": [
   {
    "id": "qatami-short",
@@ -126,14 +126,33 @@
  ],
  "radios": [
   {
-   "id": "quran-cairo",
-   "name": "إذاعة القرآن الكريم من القاهرة",
-   "url": "https://stream.zeno.fm/tv0x28xvyc9uv",
+   "name": "إذاعة القرآن الكريم من القاهرة — الرسمية",
+   "short": "القاهرة",
+   "url": "https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eCxOS4PStqG9DuEjAr2ZjZQtvS3d4y9r0cvRhvS17SGN/a_7a4vuubc6mo8.m3u8",
    "urls": [
     "https://stream.zeno.fm/tv0x28xvyc9uv",
-    "https://stream.radiojar.com/8s5u5tpdtwzuv",
-    "https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eCxOS4PStqG9DuEjAr2ZjZQtvS3d4y9r0cvRhvS17SGN/a_7a4vuubc6mo8.m3u8"
+    "https://stream.radiojar.com/8s5u5tpdtwzuv"
    ]
+  },
+  {
+   "name": "إذاعة القرآن الكريم — بث بديل",
+   "short": "بديل ١",
+   "url": "https://stream.zeno.fm/tv0x28xvyc9uv"
+  },
+  {
+   "name": "إذاعة القرآن الكريم — بث بديل ٢",
+   "short": "بديل ٢",
+   "url": "https://stream.radiojar.com/8s5u5tpdtwzuv"
+  },
+  {
+   "name": "إذاعة القرآن الكريم — الكويت",
+   "short": "الكويت",
+   "url": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3"
+  },
+  {
+   "name": "إذاعة القرآن الكريم — الشارقة",
+   "short": "الشارقة",
+   "url": "https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio"
   }
  ]
 }
